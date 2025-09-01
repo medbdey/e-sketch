@@ -1,0 +1,18 @@
+.divs{
+    height: 31.2px;
+    width: 31.2px;
+    background-color: red;
+}
+.divs:hover{
+    background-color: rgb(233, 116, 116);
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 5px;
+};
+.father{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 5px;
+}
